@@ -1,0 +1,24 @@
+TRYB BEZ DISCORDA (ZMIANA 2026-10-18)
+==================================
+Domyslnie Discord jest WYLACZONY. Uruchamiaj przez run.bat / start_bot.bat.
+Jeden glowny przelacznik w recruiter_config.json:
+  "discord_features": {"enabled": false}
+
+Wylaczone w tym trybie:
+- bot Discord (onboarding, role, kolejka 3v3 / 4v4, pingi i komendy),
+- Discord GAME: wykrywanie pokoi z zaproszeniem i powiadomienia o nich,
+- powiazane alarmy ntfy 8/8,
+- prywatna automatyczna rekrutacja zakonczona zaproszeniem Discord,
+  w tym "auto on", "contact ID" i automatyczna odpowiedz na dawne openery,
+- link Discord w nazwie reklamowego pokoju w lobby.
+
+Pozostaja: logowanie do gry, reklamowy pokoj ze zmiana kolorow JOIN i bumpem,
+lista graczy, statystyki, zapis otrzymanych PM i reczne "send ID TEKST".
+Oryginalne reklamy, rekrutacja i powiadomienia sa w kodzie; niczego nie usunieto.
+
+Aby w przyszlosci przywrocic wszystko, zmien enabled na true i uruchom
+ponownie ten sam run.bat. Wlacza to dawny community_bot.py oraz pozostale
+funkcje Discord/ntfy zgodnie z ich oryginalnymi podustawieniami.
+
+UWAGA: dalsza czesc README opisuje oryginalny tryb z Discordem (enabled=true).
+

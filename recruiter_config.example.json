@@ -1,0 +1,94 @@
+{
+  "discord_features": {
+    "enabled": false
+  },
+  "cossacks": {
+    "server_ip": "138.201.198.174",
+    "server_port": 31523,
+    "email": "WSTAW_EMAIL",
+    "password": "WSTAW_HASLO",
+    "game_key": "WSTAW_GAME_KEY",
+    "ver1": "1.0.0.7",
+    "ver2": "2.2.3",
+    "connect_timeout": 10,
+    "receive_timeout": 0.5
+  },
+  "database": {
+    "host": "127.0.0.1",
+    "port": 3306,
+    "user": "root",
+    "password": "",
+    "database": "hussars_recruiter"
+  },
+  "bot": {
+    "auto_contact": false,
+    "show_lobby_events": false,
+    "message_encoding": "cp1251",
+    "ascii_only": false,
+    "max_message_bytes": 255,
+    "contact_delay_min_seconds": 60,
+    "contact_delay_max_seconds": 120,
+    "daily_contact_limit": 0,
+    "recontact_after_days": 30,
+    "reconnect_delay_seconds": 5,
+    "max_ai_history_messages": 10,
+    "ignore_player_ids": [],
+    "stop_words": [
+      "stop",
+      "do not contact",
+      "dont contact",
+      "leave me alone",
+      "nie pisz",
+      "nie kontaktuj",
+      "odczep sie",
+      "не пиши",
+      "не надо",
+      "отстань",
+      "не связывайся",
+      "не пиши",
+      "не треба",
+      "відчепись",
+      "не зв'язуйся"
+    ],
+    "new_contact_interval_seconds": 5,
+    "reply_delay_min_seconds": 1.5,
+    "reply_delay_max_seconds": 2.8,
+    "intro_message_interval_min_seconds": 2.0,
+    "intro_message_interval_max_seconds": 3.0,
+    "initial_batch_interval_seconds": 5,
+    "beginner_detection_enabled": true,
+    "beginner_win_threshold": 60,
+    "unknown_stats_refresh_enabled": true,
+    "stats_request_interval_seconds": 0.5,
+    "stats_response_timeout_seconds": 2.0,
+    "confirm_decline": false,
+    "language_reasoning_effort": "medium"
+  },
+  "ai": {
+    "enabled": true,
+    "api_key": "",
+    "model": "gpt-5-mini",
+    "max_output_tokens": 400,
+    "reasoning_effort": "minimal",
+    "verbosity": "low"
+  },
+  "discord_notifications": {
+    "enabled": false,
+    "channel_id": "1544378233800228914",
+    "bot_token": "",
+    "room_name_contains": "ajq9yUpq86",
+    "monitor_delay_seconds": 3.0,
+    "timeout_seconds": 8.0
+  },
+  "ntfy_notifications": {
+    "enabled": true,
+    "server_url": "https://ntfy.sh",
+    "topic": "WSTAW_WLASNY_TRUDNY_DO_ODGADNIECIA_TOPIC",
+    "priority": 5,
+    "timeout_seconds": 8.0
+  },
+  "room_ad": {
+    "hub_enabled": true,
+    "hub_interval_seconds": 0.2
+  }
+}

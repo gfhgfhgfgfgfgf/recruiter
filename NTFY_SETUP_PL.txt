@@ -1,0 +1,27 @@
+NTFY - DZWIEKOWE POWIADOMIENIE 8/8
+===================================
+
+W tej wersji:
+- utworzenie pokoju 4v4 -> zwykla wiadomosc Discord, bez pingowania;
+- dolaczenie gracza -> zwykla wiadomosc Discord, bez pingowania;
+- 8/8 -> zwykla wiadomosc Discord + osobny pilny push ntfy (priority 5 / urgent).
+
+Nie ma @everyone ani @here.
+
+TOPIC TEJ KONFIGURACJI:
+hussars-4v4-1SVu22EUmS7v1bw
+
+Adres subskrypcji:
+https://ntfy.sh/hussars-4v4-1SVu22EUmS7v1bw
+
+Jak odbierac alert:
+1. Zainstaluj aplikacje ntfy na Androidzie/iOS albo otworz https://ntfy.sh w przegladarce.
+2. Dodaj subskrypcje topicu: hussars-4v4-1SVu22EUmS7v1bw
+3. Zezwol ntfy na powiadomienia i dzwiek.
+4. Na Androidzie priority=5 domyslnie uruchamia dzwiek i wibracje; mozesz tez ustawic osobny, glosny dzwiek dla tego kanalu.
+5. W przegladarce dzwiek zalezy od ustawien powiadomien Windows/przegladarki; program wysyla maksymalny priorytet 5.
+
+UWAGA:
+Topic na publicznym ntfy.sh dziala jak sekret. Osoba znajaca topic moze go subskrybowac,
+a przy publicznym serwerze bez dodatkowego uwierzytelnienia takze probowac do niego publikowac.
+Nie wrzucaj topicu publicznie, jesli ma byc tylko dla Twojej grupy.

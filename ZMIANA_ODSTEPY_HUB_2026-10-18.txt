@@ -1,0 +1,16 @@
+POPRAWKA ODSTEPOW W TYTULE / HUB (2026-10-18)
+================================================
+Odtworzono podwojne spacje w nazwie reklamowego pokoju dokladnie
+w miejscach, gdzie byly w poprzednim programie przed animacja:
+UA |  PL  |  EN  |  (HUB...) xxxxxxxxxxxxxxxxxxxxx |  NOOB |  REGULAR |  PRO |
+
+Nie dodajemy RU ani linku Discorda. Kolor JOIN pozostaje czerwony,
+styl sans13. Tempo animacji (domyslnie 0.2 s) i komendy konsoli
+pozostaja bez zmian.
+
+8 dodatkowych spacji = zmniejszenie szerokosci toru HUB z 16 do 8 znakow.
+Tytul ma nadal dokladnie 80 znakow w kazdej klatce, a pelny opis
+pokoju nadal 152 bajty, czyli miesci sie w obecnym limicie 255 bajtow
+jednobajtowego pola protokolu.
+
+Uruchomienie: run.bat. Tempo: hub 0.2 / hub 0.5 / hub off / hub on.

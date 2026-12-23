@@ -1,0 +1,47 @@
+{
+  "guild_id": 1521535106643136683,
+  "onboarding_channel_id": 1550756085449887794,
+  "roles": {
+    "language": {
+      "pl": "-PL-",
+      "en": "-EN-",
+      "uk": "-UA-",
+      "ru": "-RU-"
+    },
+    "beginner": {
+      "pl": "New player PL",
+      "en": "New player ENG",
+      "uk": "New player UA",
+      "ru": "New player RU"
+    },
+    "rules": {
+      "1k0": "1k 0pt",
+      "5k0": "5k 0pt",
+      "5k15": "5k 15pt",
+      "none": "Noob rules"
+    }
+  },
+  "messages": {
+    "beginner": {
+      "pl": "Zapraszamy do wspólnej gry osoby, które znają już podstawy. Prosty schemat rozbudowy znajdziesz na każdym z kanałów językowych. Wieczorami gramy w trybie 4 na 4 (5k 15pt).",
+      "en": "We invite players who already know the basics to join our games. You can find a simple build order on each language channel. In the evenings, we play 4v4 (5k 15pt).",
+      "uk": "Запрошуємо до спільної гри тих, хто вже знає основи. Просту схему розвитку ти знайдеш на кожному з мовних каналів. Увечері ми граємо 4 на 4 (5k 15pt).",
+      "ru": "Приглашаем играть вместе тех, кто уже знает основы. Простую схему развития ты найдёшь на каждом из языковых каналов. По вечерам мы играем 4 на 4 (5k 15pt)."
+    },
+    "regular": {
+      "pl": "Zapraszamy do wspólnej gry osoby, które znają już podstawy. Prosty schemat rozbudowy znajdziesz na każdym z kanałów językowych. Wieczorami gramy w trybie 4 na 4 (5k 15pt).",
+      "en": "We invite players who already know the basics to join our games. You can find a simple build order on each language channel. In the evenings, we play 4v4 (5k 15pt).",
+      "uk": "Запрошуємо до спільної гри тих, хто вже знає основи. Просту схему розвитку ти знайдеш на кожному з мовних каналів. Увечері ми граємо 4 на 4 (5k 15pt).",
+      "ru": "Приглашаем играть вместе тех, кто уже знает основы. Простую схему развития ты найдёшь на каждом из языковых каналов. По вечерам мы играем 4 на 4 (5k 15pt)."
+    }
+  },
+  "queue": {
+    "enabled": true,
+    "channel_id": 1554089909910769745,
+    "pings_channel_id": 1554056030013628446,
+    "min_players": 6,
+    "max_players": 8,
+    "rules_label": "5k 15pt",
+    "game_channel_id": 1544378233800228914
+  }
+}

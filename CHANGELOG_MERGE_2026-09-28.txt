@@ -1,0 +1,28 @@
+2026-09-28 - polaczona wersja
+
+- Polaczono recruiter Cossacks 3 i Discord onboarding w jeden program uruchamiany przez community_bot.py.
+- Recruiter zachowany funkcjonalnie 1:1; zmieniono jedynie nazwe jego pliku konfiguracyjnego na recruiter_config.json, aby nie kolidowal z config.json Discorda.
+- Zachowano stare powiadomienia GAME oraz ntfy recruitera bez zmiany ich kanalow/ustawien.
+- Zachowano onboarding Discord wraz z persistent buttons i aktualna baza onboarding.db.
+- Dodano panel kolejki 3v3/4v4 5k 15pt na kanale 1554055188824850463.
+- Dodano prawdziwe pingi konkretnych graczy na kanale 1554056030013628446:
+  * pierwszy prog: 6/8 (3v3 ready),
+  * brak dodatkowego pingu przy 7/8,
+  * drugi prog: 8/8 (4v4 ready).
+- Dodano JOIN, LEAVE i admin-only reset kolejki przez /queue_reset.
+- Stan kolejki i progi pingow sa trwale w onboarding.db.
+- Dane wrazliwe i podstawione ustawienia z obu przeslanych programow zachowano.
+
+2026-09-28 - queue UI cleanup
+- JOIN no longer creates a private/ephemeral "Joined: x/8" reply.
+- LEAVE no longer creates a private/ephemeral "Left the queue" reply.
+- Successful reset kolejki przez /queue_reset no longer creates a private/ephemeral confirmation.
+- Queue button clicks are acknowledged by editing the single queue panel itself.
+- Existing onboarding/recruiter/game notification behavior is unchanged.
+
+UPDATE 2026-09-28 - queue -> GAME integration
+- queue channel replaced with 1554077729081528320.
+- On LIVE detection of a newly created community room, the existing ROOM OPEN notification on the unchanged GAME channel pings exactly the Discord users who were in the queue.
+- The queue is atomically cleared at that moment and its panel refreshes to 0/8.
+- Existing GAME room/join/full notifications remain on the same channel and keep their previous behavior.
+- Existing 6/8 and 8/8 PINGS-channel notifications remain unchanged.

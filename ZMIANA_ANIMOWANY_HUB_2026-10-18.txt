@@ -1,0 +1,38 @@
+ANIMOWANY HUB / CZERWONY JOIN (2026-10-18)
+=========================================
+
+W tej wersji reklama w lobby gry korzysta z 0x19C (tworzenie) oraz 0x1AA
+(zmiana opisu istniejacego pokoju). Discord pozostaje WYLACZONY domyslnie.
+
+Co jest widoczne w reklamie:
+- UA | PL | EN (bez RU)
+- slowo HUB przesuwa sie w lewo/prawo wewnatrz szerokich nawiasow ( )
+- zamiast discord.gg/ajq9yUpq86 jest 21 liter x, czyli tyle samo znakow
+- NOOB | REGULAR | PRO pozostaja
+- JOIN: wylacznie czerwony (#FF0000), %style(sans13)% (ze zrzutu)
+- usunieto automatyczny cykl teczowych kolorow
+- tytul ma stale 80 znakow niezaleznie od pozycji HUB
+- caly opis (tytul + pole banera JOIN + BUILD) ma 152 bajty, ponizej
+  255-bajtowego limitu pola protokolu.
+
+Sterowanie w czasie dzialania, w konsoli bot>:
+  hub 0.2       - co 0.2 sekundy przesuniecie HUB o jedna pozycje
+  hub 0,5       - to samo, ale co 0.5 sekundy (obslugiwany polski przecinek)
+  hub off       - zatrzymaj przesuwanie, zachowaj pokój
+  hub on        - wznow animacje
+  hub status    - pokaz tempo, tytul i stan animacji
+  help          - pelna lista komend
+
+Tempo mozna tez ustawic na stale w recruiter_config.json:
+  "room_ad": { "hub_enabled": true, "hub_interval_seconds": 0.2 }
+Zakres w konsoli: 0.1-60 s. Ustawienia podane w konsoli sa tymczasowe;
+po restarcie wraca wartosc z recruiter_config.json.
+
+UWAGA: bardzo czeste aktualizacje 0x1AA moga byc limitowane przez
+konkretny serwer lub klienta gry. Zmiany testowano na symulowanym serwerze,
+nie w rzeczywistym lobby. Jesli animacja szarpie lub pokój znika, zacznij
+od hub 0.5 / hub 1 lub wylacz za pomoca hub off.
+
+Kod powiadomien Discord, pozostale tryby rekrutacji i automatyczny bump
+zostaly zachowane, podobnie jak pliki konfiguracyjne i baza danych.
+
